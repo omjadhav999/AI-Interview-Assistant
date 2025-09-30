@@ -1,0 +1,17 @@
+.app-container {
+  height: 100vh;
+  overflow: hidden;
+}
+
+.ant-tabs {
+  height: 100%;
+}
+
+.ant-tabs-content {
+  height: calc(100vh - 46px);
+  overflow: auto;
+}
+
+.ant-tabs-tabpane {
+  height: 100%;
+}
